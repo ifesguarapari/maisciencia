@@ -540,3 +540,29 @@ Apoios temporários desta sessão: `/tmp/maisciencia-0.5.1-actions.json`,
 `/tmp/maisciencia-0.5.1-http-results.json` e
 `/tmp/maisciencia-0.5.1-browser-results.json`. Os fatos acima, changelog,
 contratos e histórico Git constituem o registro versionado.
+
+## Preparação da release 0.5.2 (2026-12-03)
+
+A solicitação autoriza o mesmo fluxo de publicação da correção anterior,
+com versão patch pelas revisões compatíveis de conteúdo e horários. A
+revisão independente não encontrou bloqueios: equipes de Música/Ecoponto,
+Leter, IntegraCAR e programação conferidos, com dez exceções editoriais e
+fingerprint original preservado. Não houve mudanças de dependências ou API.
+
+ESLint e os 89 testes existentes passaram; `git diff --check` passou.
+Commitizen 4.19.3 criou `fix(web): update December fair exhibitors and schedule`,
+commit `5ca3f60`, com `re #2`. O hook Conventional Commits passou; Black e
+Pylint foram ignorados por não haver arquivos API alterados. A issue #2
+estava aberta e main/develop estavam alinhadas às branches remotas antes
+da integração. Pages usa workflow, domínio próprio e HTTPS obrigatório.
+
+Git Flow finalizou a feature em develop e iniciou `release/0.5.2`.
+`npm --prefix web version patch --no-git-tag-version` sincronizou manifestos
+em 0.5.2 e o changelog foi atualizado. T028 concluída. Os builds da versão,
+o resultado remoto e as verificações públicas aguardam evidências próprias.
+
+Builds e checks da versão preparada passaram: 66 arquivos, 905 referências
+internas em `/maisciencia/` e 908 em `/`, onze HTMLs e SEO válido nas duas
+bases. O validador SDD passou com nove features, 95 requisitos e 146 tarefas.
+A instalação limpa de dependências será executada pelo workflow antes do
+deploy; não houve alterações no lockfile além da versão da aplicação.

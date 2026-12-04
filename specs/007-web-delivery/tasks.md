@@ -63,6 +63,6 @@ issue. Nenhuma tarefa presume publicação ou homologação humana.
 
 ## Release patch 0.5.2
 
-- [ ] T028 [US2] Revisar as correções de equipes, Leter, IntegraCAR e horários, executar os checks pertinentes e criar o commit `fix(web)` pelo Commitizen com `re #2`; finalizar a feature e preparar `release/0.5.2`, sincronizando manifestos e changelog (FR-002, FR-009, FR-010).
+- [x] T028 [US2] Revisar as correções de equipes, Leter, IntegraCAR e horários, executar os checks pertinentes e criar o commit `fix(web)` pelo Commitizen com `re #2`; finalizar a feature e preparar `release/0.5.2`, sincronizando manifestos e changelog (FR-002, FR-009, FR-010).
 - [ ] T029 [US2] Validar builds/checks nas duas bases, registrar a preparação pelo Commitizen, finalizar Git Flow e enviar main/develop/tag 0.5.2; acompanhar o resultado do SHA exato no GitHub Actions (FR-002, FR-003, FR-004, FR-005, FR-006, FR-010).
 - [ ] T030 [US3] Conferir textos, programação, recursos e layout publicados por HTTPS e navegador, publicar notas e evidências reais, preservar a issue #2 aberta e devolver `feature/issue/2` recriada pelo Git Flow, ativa, limpa e alinhada a develop (FR-005, FR-006, FR-007, FR-008, FR-009, FR-010).

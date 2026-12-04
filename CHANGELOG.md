@@ -3,6 +3,18 @@
 As releases da web seguem a política SemVer descrita em
 [CONTRIBUTING.md](CONTRIBUTING.md). As versões da API são independentes.
 
+## 0.5.2 - 2026-12-03
+
+### Correções
+
+- Equipes do Laboratório Maker de Música e do Aplicativo Ecoponto Certo
+  identificadas como Grupo de Pesquisa em Tecnologias Educacionais do Ifes Guarapari.
+- Exposição, equipe e descrição atualizadas para o Leter do Ifes Colatina.
+- Espaço do Desenvolvimento Capixaba atualizado com a exposição Ciência
+  aplicada à gestão ambiental e o Projeto IntegraCAR do Ifes Colatina.
+- Momento cultural antecipado para 16h e encerramento para 16h30.
+- Revisões editoriais rastreadas sem alterar o fingerprint da fonte original.
+
 ## 0.5.1 - 2026-11-18
 
 ### Correções
