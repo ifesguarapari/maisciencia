@@ -225,3 +225,41 @@ Remover o PNG da pasta pública, mantendo os registros históricos de sua
 publicação em 0.5.0. Conferir build e referências para evitar recurso antigo
 ou ausente; preservar o conteúdo e o link da Jornada. A correção permanece
 na feature local, sem executar nova release por esta solicitação.
+
+## Expositor do Laboratório Maker de Música
+
+Atualizar somente `exhibitor` da atividade `culture` em `december-data.js`.
+O contrato registra a substituição autorizada com valor original e atual.
+O teste existente de fidelidade verifica o novo valor e recompõe os campos
+da fonte para conferir o fingerprint original, preservando a proteção dos
+outros conteúdos. Registrar checks em `verification.md`; manter a alteração
+local para a sequência de correções solicitada pelo usuário.
+
+## Exposição do Leter
+
+Reutilizar as exceções editoriais do contrato para os três campos da
+atividade `museum`: `exhibition`, `exhibitor` e `description`. Preservar o
+valor original de cada campo para conferir o fingerprint da fonte pelo
+teste existente; manter a correção anterior de `culture` e os demais textos.
+
+## Equipe do Aplicativo Ecoponto Certo
+
+Substituir somente `territory.exhibitor` e acrescentar a exceção editorial
+no contrato, preservando o valor da fonte, as correções anteriores e a
+verificação existente do fingerprint. Manter a alteração na feature local.
+
+## Espaço do Desenvolvimento Capixaba
+
+Atualizar título, resumo, exposição, expositor e descrição de `entrepreneurship`
+a partir dos textos fornecidos sobre o IntegraCAR. Sincronizar o título no
+catálogo do contrato e acrescentar cinco exceções editoriais com os valores
+da fonte preservados. Reutilizar os testes de fidelidade e HTML existentes;
+manter ID, número e interação e não alterar os recursos visuais nesta correção.
+
+## Ajuste da programação
+
+Atualizar `schedule.items` de `december-data.js` e o contrato para Momento
+cultural às 16h (`16:00`) e Encerramento às 16h30 (`16:30`). O renderer
+compartilhado deriva o HTML dos dados; reutilizar o teste existente de
+programação, adequando seu nome à versão vigente. Sincronizar a documentação
+atual e manter históricos da extração original sem alteração.

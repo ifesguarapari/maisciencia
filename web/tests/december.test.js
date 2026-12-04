@@ -19,10 +19,15 @@ const expectedActivities = expected.axes.flatMap(({ activities }) => activities)
 const escapeMarkup = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;')
 const entries = (html) => [...html.matchAll(/<article\b[^>]*\bid="activity-([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
 
-test('the December activity content preserves the complete independent DOCX fingerprint', () => {
+test('the December activity content preserves the DOCX fingerprint and authorized editorial changes', () => {
   const { algorithm, fields, value } = expected.sourceContentFingerprint
   assert.deepEqual(fields, expected.activityFields)
-  const records = activities.map((activity) => fields.map((field) => activity[field]))
+  const records = activities.map((activity) => fields.map((field) => {
+    const override = expected.editorialOverrides?.find((item) => item.activityId === activity.id && item.field === field)
+    if (!override) return activity[field]
+    assert.equal(activity[field], override.value)
+    return override.sourceValue
+  }))
   assert.equal(createHash(algorithm).update(JSON.stringify(records), 'utf8').digest('hex'), value)
   assert.deepEqual(decemberFair.axes.map(({ id, number, title, activities }) => ({
     id, number, title, activities: activities.map(({ id, number, title }) => ({ id, number, title })),
@@ -73,7 +78,7 @@ for (const base of contract.basePaths) {
     }
   })
 
-  test(`December retains the four source times, invited schools and separately scoped JIC under ${base}`, () => {
+  test(`December presents the current schedule, invited schools and separately scoped JIC under ${base}`, () => {
     const html = renderPageContent(source.replaceAll('%BASE_URL%', base), route, base)
     const program = html.match(/<section id="program"[\s\S]*?<\/section>/)[0]
     const times = [...program.matchAll(/<time datetime="([^"]+)">([^<]+)<\/time><h3>([^<]+)<\/h3>/g)]

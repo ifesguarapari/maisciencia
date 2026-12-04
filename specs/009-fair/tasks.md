@@ -107,3 +107,15 @@ verifica a implementação nem conclui T017–T019.
 ## Arte vetorial da Jornada
 
 - [x] T021 [US4] Usar o SVG fornecido em `web/public/images/feira/jic2026.svg`, atualizar dados, dimensões no renderer, contrato e documentação, remover `jic2026.png` e conferir as referências e os checks pertinentes em `verification.md` (FR-002, FR-010, FR-017, FR-019).
+
+## Correções editoriais de dezembro
+
+- [x] T022 [US4] Substituir o expositor do Laboratório Maker de Música em `web/src/december-data.js`, registrar a exceção no contrato e adaptar a verificação existente de fidelidade, preservando o fingerprint original e registrando os checks em `verification.md` (FR-016).
+
+- [x] T023 [US4] Substituir exposição, expositor e descrição da atividade `museum` pelos textos do Leter fornecidos pelo usuário em `web/src/december-data.js`, registrar as três exceções no contrato e conferir os testes e a renderização, preservando a correção anterior e o fingerprint da fonte (FR-016).
+
+- [x] T024 [US4] Atualizar somente o expositor do Aplicativo Ecoponto Certo em `web/src/december-data.js`, registrar a exceção editorial e conferir os checks existentes, preservando as correções anteriores (FR-016).
+
+- [x] T025 [US4] Atualizar os cinco campos solicitados de `entrepreneurship` para o Espaço do Desenvolvimento Capixaba e o Projeto IntegraCAR em `web/src/december-data.js`, sincronizar catálogo e exceções no contrato e conferir a renderização e os testes existentes (FR-016).
+
+- [x] T026 [US4] Atualizar Momento cultural para 16h e Encerramento para 16h30 nos dados, contrato, especificação e documentação vigente, conferir teste existente e HTML e registrar evidências (FR-018).
