@@ -602,3 +602,21 @@ programação no HTML contém os quatro horários vigentes, sem 17h30 ou 18h00.
 A validação SDD passou com nove features, 95 requisitos e 143 tarefas;
 `git diff --check` passou. Alterações locais em `feature/issue/2`, sem nova
 conferência de navegador, commit ou publicação nesta rodada.
+
+## Correções de dezembro publicadas em 0.5.2 (2026-12-03)
+
+As correções T022–T026 foram publicadas pela tag 0.5.2, SHA
+`1941ec61ab6506ee9cc6bdf3655c77f82a1cb4b2`, com build e deploy aprovados no
+[run 47251675123](https://github.com/ifesguarapari/maisciencia/actions/runs/47251675123).
+A conferência HTTPS verificou os quatro cards completos de Música, Leter,
+Ecoponto e IntegraCAR e a programação com Momento cultural às 16h e
+Encerramento às 16h30, preservando 14h30 e 15h00. Onze rotas, metadados,
+robots e sitemap passaram com 13 respostas 200, sem falhas.
+
+Chrome em produção passou em 1440, 390 e 320 px, sem erros ou rolagem
+horizontal, com abertura por teclado do detalhe Leter, textos completos,
+20 ilustrações carregadas e SVG da Jornada. As duas capturas móveis foram
+inspecionadas. Permanecem 20 atividades, cinco eixos, 13 instituições,
+data e local corretos. Detalhes de Commitizen, Git Flow, jobs, notas e
+limites estão nas [evidências de entrega](../007-web-delivery/verification.md).
+A issue #2 foi conferida aberta e a feature recriada após o deploy.

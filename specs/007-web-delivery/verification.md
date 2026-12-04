@@ -566,3 +566,51 @@ internas em `/maisciencia/` e 908 em `/`, onze HTMLs e SEO válido nas duas
 bases. O validador SDD passou com nove features, 95 requisitos e 146 tarefas.
 A instalação limpa de dependências será executada pelo workflow antes do
 deploy; não houve alterações no lockfile além da versão da aplicação.
+
+### Implantação e validação pública de 0.5.2
+
+O Commitizen criou `build(release): prepare 0.5.2`, commit `7407f46`, com
+`re #2`; o hook Conventional Commits passou. Git Flow finalizou a release,
+criou a tag anotada 0.5.2 e sincronizou main/develop. Main e tag apontam para
+`1941ec61ab6506ee9cc6bdf3655c77f82a1cb4b2`, com retorno em develop no commit
+`36ae9fac6d85c0d87f5a35580ab15a5385d7257a`. O push atômico enviou ambas as
+branches e a tag sem reescrever histórico. A interrupção da sessão ocorreu
+após esse envio; a retomada conferiu o estado remoto existente sem repetir
+bump, commits ou publicação do código.
+
+O [run 47251675123](https://github.com/ifesguarapari/maisciencia/actions/runs/47251675123)
+terminou em success para o SHA exato da release. O job de build
+`144768714007` e o de deploy `144768936851` passaram. A instalação limpa,
+ESLint, testes, SDD, build e check do artefato foram aprovados no workflow.
+
+A conferência HTTPS usou TLS normal e até seis downloads simultâneos:
+13 respostas HTTP 200, sem falhas, cobrindo onze rotas, robots e sitemap.
+Títulos, descrições, canonical, Open Graph e Twitter foram conferidos;
+quatro páginas estão indexáveis e sete provisórias continuam com noindex.
+O sitemap contém quatro URLs. Os quatro cards atualizados correspondem
+integralmente aos textos aprovados: Música, Leter, Ecoponto e IntegraCAR.
+Foram preservados 20 atividades, cinco eixos, 13 instituições, data 04/12/2026
+e Ifes Vila Velha. Os horários publicados são 14h30, 15h00, 16h e 16h30.
+Nenhuma requisição foi feita à API ou a sites externos nesta conferência.
+
+Chrome real em produção passou em 1440, 390 e 320 px: 106 respostas e nenhum
+erro de console, execução ou recurso. Os textos e os quatro horários foram
+verificados em cada largura; Enter abriu a descrição do Leter e o texto
+longo não causou rolagem horizontal. As 20 ilustrações carregaram com
+proporções preservadas e sem transformação de escala; a imagem da Jornada
+carregou como SVG. As capturas móveis de Leter e IntegraCAR foram inspecionadas.
+O navegador e o perfil temporário foram encerrados. Esta rodada não repetiu
+PWA offline, atualização de clientes instalados, Search Console ou prévia
+real no WhatsApp e não representa homologação editorial humana.
+
+As [notas 0.5.2](https://github.com/ifesguarapari/maisciencia/releases/tag/0.5.2)
+foram publicadas vinculadas à tag existente. A issue #2 foi conferida aberta.
+Após o deploy, `git flow feature start issue/2` recriou a feature a partir
+de develop em `36ae9fa`, com árvore limpa. T028–T030 concluídas; a consolidação
+documental em develop será incorporada por fast-forward na feature para
+preservar seu alinhamento e estado final limpo. A versão API permanece 0.1.0.
+
+Apoios temporários: `/tmp/maisciencia-0.5.2-actions.json`,
+`/tmp/maisciencia-0.5.2-http-results.json` e
+`/tmp/maisciencia-0.5.2-browser-results.json`. Os registros versionados,
+contratos, changelog e histórico Git são as evidências permanentes.
