@@ -506,3 +506,99 @@ e 135 tarefas, e `git diff --check` passou.
 Não foram criados testes específicos para a troca do recurso. A conferência
 desta rodada cobre o SVG e o artefato estático, sem nova execução de página
 no navegador ou publicação. A alteração permanece na feature local.
+
+## SVG da Jornada publicado em 0.5.1 (2026-11-18)
+
+A troca local foi implantada pela tag 0.5.1, SHA
+`3c1bc814027770a0c426c2aaa3682124d85ce17f`, com build e deploy aprovados no
+[run 44239581080](https://github.com/ifesguarapari/maisciencia/actions/runs/44239581080).
+O SVG responde 200 com MIME correto e hash idêntico ao arquivo fornecido;
+o PNG removido retorna 404. HTML e precache usam somente o SVG.
+Chrome em produção confirmou carregamento e proporção em 1440, 390 e 320 px,
+sem rolagem horizontal ou erros, e a seção móvel foi inspecionada. O conteúdo
+da Jornada e a data do encontro permanecem preservados. Detalhes de versão,
+Commitizen, Git Flow e validação estão nas
+[evidências de entrega](../007-web-delivery/verification.md).
+
+## Expositor do Laboratório Maker de Música (2026-12-03)
+
+T022 concluída: por solicitação do usuário, o campo `exhibitor` da atividade
+`culture` passa a “Grupo de Pesquisa em Tecnologias Educacionais do Ifes
+Guarapari”. A exposição e os demais campos permanecem preservados.
+O contrato registra a correção autorizada, mantendo o fingerprint original
+do DOCX; o teste existente exige o novo valor e recompõe a célula original
+somente para conferir a integridade da fonte.
+
+ESLint, os 89 testes existentes e o build/check da base raiz passaram
+(66 arquivos, 908 referências internas, onze HTMLs e SEO válido).
+O card gerado no HTML inicial contém o novo expositor, sem o anterior.
+A validação SDD passou com nove features, 95 requisitos e 139 tarefas;
+`git diff --check` passou. Não houve nova conferência em navegador,
+commit, release ou publicação; a correção permanece em `feature/issue/2`.
+
+## Exposição do Leter (2026-12-03)
+
+T023 concluída: a atividade `museum` usa a exposição “Laboratório de Extensão
+em Tecnologias Educacionais e Robótica”, o expositor “Alunos do Leter do Ifes
+Colatina” e a descrição integral enviada pelo usuário. A conferência
+independente confirmou igualdade dos três textos com o pedido, preservação
+de “Museu do Agora”, resumo, interação e correção anterior de `culture`.
+O contrato acrescenta três exceções, mantendo quatro no total e o
+fingerprint original da fonte. O teste existente verifica os valores
+editoriais autorizados sem substituir a referência documental original.
+
+ESLint e os 89 testes existentes passaram. Build/check na base raiz passou
+com 66 arquivos, 908 referências internas, onze HTMLs e SEO válido. O HTML
+estático contém os três campos completos do Leter e não contém o texto
+anterior de LabSea no card. O validador SDD passou com nove features,
+95 requisitos e 140 tarefas; `git diff --check` passou. Não houve nova
+execução em navegador ou publicação; as alterações permanecem locais em
+`feature/issue/2` para a sequência de correções solicitada.
+
+## Equipe do Aplicativo Ecoponto Certo (2026-12-03)
+
+T024 concluída: `territory.exhibitor` foi substituído por “Grupo de Pesquisa
+em Tecnologias Educacionais do Ifes Guarapari”. O contrato acrescenta a
+quinta exceção editorial, preservando o valor original e as correções de
+Música e Leter. O fingerprint da fonte permanece intacto e o teste existente
+verifica o novo valor. O card do HTML estático apresenta a equipe solicitada,
+sem a identificação anterior com Geted.
+
+ESLint, os 89 testes existentes e build/check da base raiz passaram, com
+66 arquivos, 908 referências internas, onze HTMLs e SEO válido. A validação
+SDD passou com nove features, 95 requisitos e 141 tarefas; `git diff --check`
+passou. Alteração local em `feature/issue/2`, sem nova conferência em navegador,
+commit ou publicação nesta rodada.
+
+## Espaço do Desenvolvimento Capixaba e IntegraCAR (2026-12-03)
+
+T025 concluída: os cinco campos de `entrepreneurship` receberam exatamente
+os textos fornecidos: título “Espaço do Desenvolvimento Capixaba”, resumo
+sobre apoio aos negócios e organizações capixabas, exposição “Ciência aplicada
+à gestão ambiental”, expositor “Equipe do Projeto IntegraCAR do Ifes Colatina”
+e descrição integral do IntegraCAR. A conferência independente confirmou
+os textos e a preservação das correções anteriores. O catálogo foi sincronizado;
+há dez exceções editoriais, mantendo os valores originais e o fingerprint
+do DOCX. ID, número, imagem e interação foram preservados.
+
+ESLint e os 89 testes existentes passaram. Build/check na base raiz passou
+com 66 arquivos, 908 referências internas, onze HTMLs e SEO válido. Os cinco
+campos estão presentes no HTML inicial, sem a identificação anterior do Sebrae
+no card. O validador SDD passou com nove features, 95 requisitos e 142 tarefas;
+`git diff --check` passou. Alterações locais em `feature/issue/2`, sem nova
+execução em navegador, commit ou publicação nesta rodada.
+
+## Horários atualizados (2026-12-03)
+
+T026 concluída: Momento cultural às 16h (`16:00`) e Encerramento às 16h30
+(`16:30`) nos dados, contrato e documentação vigente. Credenciamento às
+14h30 e visita às 15h foram preservados. O teste existente foi renomeado
+para refletir a programação atual, em vez de os horários da fonte original.
+Os registros históricos da extração do DOCX não foram reescritos.
+
+ESLint e os 89 testes existentes passaram. Build/check na base raiz passou
+com 66 arquivos, 908 referências internas, onze HTMLs e SEO válido. A
+programação no HTML contém os quatro horários vigentes, sem 17h30 ou 18h00.
+A validação SDD passou com nove features, 95 requisitos e 143 tarefas;
+`git diff --check` passou. Alterações locais em `feature/issue/2`, sem nova
+conferência de navegador, commit ou publicação nesta rodada.

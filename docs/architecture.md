@@ -128,7 +128,7 @@ A rota `/feira/202612` apresenta os cinco eixos e 20 atividades do documento
 `202612.docx`, com uma ilustração SVG por subtítulo, descrições em detalhes
 nativos, exposição, expositor e interatividade. A programação explicita
 Ifes Vila Velha em 04/12/2026, data confirmada pelo usuário, com horários
-14h30, 15h, 17h30 e 18h. O trecho
+14h30, 15h, 16h e 16h30. O trecho
 da Jornada de Integração usa `jic2026.svg` e o site oficial, atribuindo
 30/11–04/12/2026 e a participação aberta ao público somente à Jornada. A
 FEMAIS mantém o público convidado das 13 instituições. As rotas

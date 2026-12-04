@@ -25,13 +25,13 @@ export const decemberFair = {
         "title": "Visita aos estandes"
       },
       {
-        "time": "17:30",
-        "displayTime": "17h30",
+        "time": "16:00",
+        "displayTime": "16h",
         "title": "Momento cultural"
       },
       {
-        "time": "18:00",
-        "displayTime": "18h00",
+        "time": "16:30",
+        "displayTime": "16h30",
         "title": "Encerramento"
       }
     ]
@@ -88,7 +88,7 @@ export const decemberFair = {
           "summary": "Apresentação de estudos e produções relacionados à cultura, à história, ao patrimônio, à ciência e à tecnologia.",
           "exhibition": "Laboratório Maker de Música",
           "description": "A proposta representa uma iniciativa inovadora que une cultura maker, gamificação e expressão sonora no contexto educacional, transformando o aprendizado musical em uma experiência prática, interativa e tecnológica. O som não é algo estático na partitura, mas sim uma resposta física e digital gerada pela interação corporal, sensores, circuitos eletrônicos ou interfaces digitais. Insere desafios, fases, interatividade e recompensas no ensino da música, tornando a compreensão de conceitos como ritmo, frequência, timbre e harmonia muito mais envolvente.",
-          "exhibitor": "Alunos do Curso Multimeios Didáticos do Ifes Cefor",
+          "exhibitor": "Grupo de Pesquisa em Tecnologias Educacionais do Ifes Guarapari",
           "interaction": "Realize movimentos corporais para produzir sons fantásticos e acumular pontos na feira."
         },
         {
@@ -96,9 +96,9 @@ export const decemberFair = {
           "number": 4,
           "title": "Museu do Agora",
           "summary": "Espaço interativo dedicado ao registro, à interpretação e à exposição de acontecimentos, objetos, tecnologias, manifestações culturais e transformações sociais do tempo presente, analisados sob perspectiva histórica.",
-          "exhibition": "Laboratório de Soluções e Estudos Avançados",
-          "description": "O LabSea dedica-se ao desenvolvimento de tecnologias inteligentes nas áreas de visão computacional, espaço inteligente, robótica e aprendizado de máquina. O laboratório foca na criação de soluções que integram percepção visual avançada com sistemas de controle autônomo, utilizando infraestrutura de computação acelerada para processamento de alto desempenho. Nossas atividades abrangem desde o desenvolvimento de agentes autônomos em ambientes virtuais até a implementação de sistemas robóticos físicos, como robôs hexápodes, quadrúpedes e drones, integrados em espaços inteligentes. O LabSea busca não apenas o avanço técnico, mas também a formação de recursos humanos qualificados para atender às demandas de inovação e robótica móvel.",
-          "exhibitor": "Alunos do LabSea do Ifes Guarapari",
+          "exhibition": "Laboratório de Extensão em Tecnologias Educacionais e Robótica",
+          "description": "O Laboratório de Extensão em Tecnologias Educacionais e Robótica (Leter) é um programa de extensão do Campus Colatina que propõe desenvolver ações que disponibilizem o acesso e o uso das Tecnologias de Informação e Comunicação (TICs) de forma a promover a inclusão digital no cotidiano das pessoas de acordo com seus contextos e suas realidades e o aprendizado e raciocínio lógico por meio do pensamento computacional e da robótica educacional. Dentre as ações realizadas e previstas, destacam-se projetos, treinamentos e cursos com o propósito de tornar o pensamento computacional acessível aos alunos de escolas públicas do município de Colatina e municípios limítrofes, fazendo uso da lógica de programação e da robótica educacional. Ademais, objetivamos ofertar cursos de formação inicial e continuada para jovens e adultos, capacitação e palestras para professores sobre aplicação das tecnologias na sala de aula, organização e participação em eventos e competições e produção de material de apoio ao uso de tecnologias educacionais.",
+          "exhibitor": "Alunos do Leter do Ifes Colatina",
           "interaction": "Responda o que imagina sobre como serão as tecnologias atuais no futuro e ganhe pontos por cada viagem no tempo."
         },
         {
@@ -232,7 +232,7 @@ export const decemberFair = {
           "summary": "Ações destinadas à valorização dos conhecimentos tradicionais, comunitários e populares, bem como ao desenvolvimento de soluções construídas com participação social.",
           "exhibition": "Aplicativo Ecoponto Certo",
           "description": "O descarte incorreto de resíduos, como óleo de cozinha, pilhas e eletrônicos, é agravado pela fragmentação e desatualização de informações sobre pontos de coleta. O aplicativo surge para centralizar e facilitar o acesso a esses dados, voltada ao mapeamento colaborativo e inteligente de ecopontos, buscando conectar cidadãos, cooperativas locais e empresas de reciclagem.",
-          "exhibitor": "Geted (Grupo de Pesquisa em Tecnologias Educacionais) do Ifes Guarapari",
+          "exhibitor": "Grupo de Pesquisa em Tecnologias Educacionais do Ifes Guarapari",
           "interaction": "Para cada ecoponto encontrado, uma possibilidade para aproximar você da pontuação máxima na feira."
         },
         {
@@ -276,11 +276,11 @@ export const decemberFair = {
         {
           "id": "entrepreneurship",
           "number": 19,
-          "title": "Espaço do Microempreendedor Capixaba",
-          "summary": "Atividades de educação empreendedora, inovação, tecnologia para pequenos negócios e apresentação de iniciativas desenvolvidas por empreendedores locais.",
-          "exhibition": "Espaço Sebrae Empreendedorismo",
-          "description": "Conversa voltada para quem quer tirar uma ideia do papel ou modernizar um pequeno negócio. A exposição reúne ferramentas de inovação, dicas de gestão e casos reais de empreendedores capixabas, mostrando caminhos práticos para empreender com apoio técnico e tecnologia.",
-          "exhibitor": "Consultor do Sebrae-ES",
+          "title": "Espaço do Desenvolvimento Capixaba",
+          "summary": "Atividades de educação empreendedora, inovação, tecnologia para apoio aos negócios e apresentação de iniciativas desenvolvidas por organizações capixabas.",
+          "exhibition": "Ciência aplicada à gestão ambiental",
+          "description": "O Projeto IntegraCAR é uma iniciativa do Instituto Federal do Espírito Santo (Ifes) em parceria com o Governo do Espírito Santo para modernizar, analisar e validar o Cadastro Ambiental Rural (CAR) no estado. Tem por objetivo agilizar a análise e validação do CAR, apoiar a regularização ambiental e a recomposição florestal, aplicando geoprocessamento, sensoriamento remoto, inteligência artificial, automação de processos e inteligência de dados.",
+          "exhibitor": "Equipe do Projeto IntegraCAR do Ifes Colatina",
           "interaction": "Dinâmicas para testar ideias inovadoras na hora, saindo do papel e indo direto para o placar."
         },
         {

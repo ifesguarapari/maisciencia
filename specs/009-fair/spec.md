@@ -75,7 +75,7 @@ os expositores e a programação no Ifes Vila Velha para aproveitar o encontro.
   oficinas e permite consultar exposição, resumo, descrição, expositor e
   interatividade fornecidos. Textos extensos podem usar detalhes nativos.
 - Encontro credenciamento às 14h30, visita aos estandes às 15h, momento
-  cultural às 17h30 e encerramento às 18h, em 04 de dezembro de 2026
+  cultural às 16h e encerramento às 16h30, em 04 de dezembro de 2026
   (04/12/2026), data confirmada pelo usuário.
 - A Jornada de Integração tem trecho próprio com a imagem fornecida, site
   oficial e período de 30 de novembro a 4 de dezembro de 2026. Esse intervalo
@@ -180,8 +180,8 @@ os expositores e a programação no Ifes Vila Velha para aproveitar o encontro.
   acessíveis da Feira, sem animação de escala; imagens DEVEM ter alternativa
   textual adequada e dimensões estáveis.
 - **FR-018**: A programação DEVE identificar explicitamente Ifes Vila Velha e
-  conter 14h30 credenciamento, 15h visita aos estandes, 17h30 momento cultural e
-  18h encerramento em 04 de dezembro de 2026 (04/12/2026), conforme
+  conter 14h30 credenciamento, 15h visita aos estandes, 16h momento cultural e
+  16h30 encerramento em 04 de dezembro de 2026 (04/12/2026), conforme
   confirmação explícita do usuário. Essa data DEVE aparecer no card da etapa,
   no destaque e na programação de dezembro, assim como nos metadados. O público
   DEVE ser o grupo convidado descrito na fonte, incluindo professores,
@@ -293,3 +293,35 @@ mantê-la aberta continua válida, inclusive se o rodapé `fix #2` acionar
 fechamento automático. Resultados de release, produção e recriação da
 feature só serão registrados após execução real; inscrições, aplicativo
 e demais funcionalidades pendentes continuam fora deste escopo.
+
+## Correção editorial de 2026-12-03
+
+Por solicitação do usuário, a exposição Laboratório Maker de Música passa a
+identificar o expositor como “Grupo de Pesquisa em Tecnologias Educacionais
+do Ifes Guarapari”. Essa correção de FR-016 prevalece sobre o texto do DOCX;
+o título da exposição e os demais campos permanecem preservados. Registrar
+a exceção editorial no contrato sem reescrever o fingerprint da fonte original.
+
+Ainda em 2026-12-03, o usuário substitui a exposição da atividade `museum`
+pelo “Laboratório de Extensão em Tecnologias Educacionais e Robótica”,
+com “Alunos do Leter do Ifes Colatina” e a descrição integral fornecida sobre
+extensão, inclusão digital, pensamento computacional, robótica e formação.
+A correção de FR-016 preserva o título “Museu do Agora”, o resumo, a
+interatividade e a atualização anterior do Laboratório Maker de Música.
+
+O Aplicativo Ecoponto Certo também passa a identificar o expositor como
+“Grupo de Pesquisa em Tecnologias Educacionais do Ifes Guarapari”, conforme
+a correção solicitada em 2026-12-03. Essa exceção de FR-016 substitui somente
+o campo de equipe da atividade `territory`.
+
+A atividade `entrepreneurship` passa a se chamar “Espaço do Desenvolvimento
+Capixaba”, com o resumo fornecido sobre apoio aos negócios e organizações
+capixabas. A exposição será “Ciência aplicada à gestão ambiental”, com
+“Equipe do Projeto IntegraCAR do Ifes Colatina” e a descrição integral enviada
+sobre o Cadastro Ambiental Rural, regularização e tecnologias aplicadas.
+Essa correção de FR-016, solicitada em 2026-12-03, substitui os cinco campos
+textuais indicados, preservando as correções anteriores.
+
+Em 2026-12-03, o usuário antecipa o Momento cultural para 16h e o
+Encerramento para 16h30. Esses horários atualizam US4 e FR-018; credenciamento
+às 14h30, visita aos estandes às 15h, data e local permanecem preservados.

@@ -194,3 +194,21 @@ Finalizar a branch atual pelo Git Flow e preparar a release regular a partir
 de `develop`; manter tag imutável, checks e implantação pela main no Actions.
 Após sucesso, conferir SVG, remoção do PNG e apresentação por HTTPS, registrar
 as evidências e devolver `feature/issue/2` ativa, limpa e alinhada a develop.
+
+## Correções editoriais e de programação: release 0.5.2
+
+Em 2026-12-03, o usuário autorizou implantar as alterações seguindo o processo
+anterior. A versão patch 0.5.2 reúne as correções compatíveis de
+[009-fair](../009-fair/spec.md): equipes de Música e Ecoponto, exposição do
+Leter, Espaço do Desenvolvimento Capixaba com IntegraCAR e programação com
+Momento cultural às 16h e Encerramento às 16h30. O inventário permanece com
+onze HTMLs, quatro páginas indexáveis e sete provisórias.
+
+Registrar a correção pelo Commitizen como `fix(web)` com `re #2`, finalizar
+a feature atual pelo Git Flow e preparar a release em `develop`. Sincronizar
+manifestos e changelog, validar as duas bases, finalizar a release com tag
+imutável e acompanhar a implantação do SHA exato de main no GitHub Actions.
+Após a conferência HTTPS e de navegador, publicar as notas e registrar as
+evidências em develop. Recriar `feature/issue/2` pelo Git Flow, devolvendo-a
+ativa, limpa e alinhada a develop. A referência não conclusiva preserva a
+decisão de manter a issue #2 aberta; conferir seu estado ao finalizar.

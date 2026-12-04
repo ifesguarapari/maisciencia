@@ -225,3 +225,24 @@ como `build(release)`. Finalizar, enviar main/develop/tag e acompanhar o SHA
 exato no Actions. Conferir o SVG publicado, PNG ausente e proporção visual.
 Registrar resultados reais como `docs(release)`, preservando a issue aberta,
 e recriar a feature após o deploy. Não alterar dependências ou a versão API.
+
+## Release patch 0.5.2
+
+Consolidar as correções editoriais e de horários de dezembro com Commitizen,
+tipo `fix(web)` e referência `re #2`. Finalizar a feature em develop e iniciar
+`release/0.5.2` pelo Git Flow. Executar
+`npm --prefix web version patch --no-git-tag-version` uma vez, sincronizar o
+changelog e registrar a preparação como `build(release)` após os checks.
+
+Conferir lint, testes existentes, validação SDD e builds/checks nas bases `/`
+e `/maisciencia/`. Finalizar a release com tag anotada 0.5.2 e enviar
+main/develop/tag de forma atômica, sem reescrever histórico. Acompanhar os jobs
+do SHA exato no Actions; depois conferir os textos completos, horários, imagens
+e layout publicados por HTTPS e navegador. Registrar os resultados reais e
+seus limites e publicar as notas vinculadas à tag existente.
+
+Consolidar a documentação em develop com Commitizen como `docs(release)` e
+`re #2`. Recriar `feature/issue/2` pelo Git Flow após o deploy; se a criação
+anteceder o commit documental, sincronizá-la por fast-forward. Confirmar branch
+ativa, árvore limpa, HEAD igual a develop e issue #2 aberta. A API mantém seu
+versionamento e sua infraestrutura independentes.
